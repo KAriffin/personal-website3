@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#f4ab9a" stroke-opacity=".15"/></pattern>
+    <radialGradient id="bg"><stop stop-color="#683942"/><stop offset=".58" stop-color="#3c232d"/><stop offset="1" stop-color="#24181f"/></radialGradient>
+    <radialGradient id="core" cx="36%" cy="31%"><stop stop-color="#ffd1a6"/><stop offset=".47" stop-color="#fe9a7e"/><stop offset="1" stop-color="#ae5060"/></radialGradient>
+    <linearGradient id="orbit"><stop stop-color="#c8696f"/><stop offset=".49" stop-color="#ffd2a9"/><stop offset="1" stop-color="#f98e76"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#ffc19d" stop-opacity=".44"/><stop offset="1" stop-color="#ff896f" stop-opacity="0"/></radialGradient>
+    <linearGradient id="mint"><stop stop-color="#75a98e"/><stop offset="1" stop-color="#caf2d4"/></linearGradient>
+    <clipPath id="globe"><circle cx="240" cy="200" r="46"/></clipPath>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h480v400H0z"/>
+  <path fill="url(#grid)" d="M0 0h480v400H0z"/>
+  <g fill="none" stroke="#e7a99b" stroke-opacity=".29">
+    <path d="M240 22v356M30 200h420M72 32l336 336M72 368L408 32" stroke-dasharray="3 6"/>
+    <circle cx="240" cy="200" r="158" stroke-dasharray="2 8"/><circle cx="240" cy="200" r="124" stroke-dasharray="3 6"/>
+    <circle cx="240" cy="200" r="179" stroke-dasharray="17 9 2 9" stroke-opacity=".23"/>
+    <path d="M30 61V35h27m366 0h27v26M30 339v26h27m366 0h27v-26" stroke-opacity=".9"/>
+  </g>
+  <circle cx="240" cy="200" r="110" fill="url(#light)"/>
+  <g fill="none" stroke-width="1.35">
+    <ellipse cx="240" cy="200" rx="165" ry="55" transform="rotate(-25 240 200)" stroke="url(#orbit)"/>
+    <ellipse cx="240" cy="200" rx="163" ry="52" transform="rotate(33 240 200)" stroke="url(#orbit)" opacity=".85"/>
+    <ellipse cx="240" cy="200" rx="154" ry="54" transform="rotate(88 240 200)" stroke="url(#mint)" opacity=".77"/>
+  </g>
+  <circle cx="240" cy="200" r="46" fill="url(#core)" stroke="#ffc2a2" stroke-width="1.1"/>
+  <g clip-path="url(#globe)" fill="none" stroke="#582c42" stroke-opacity=".63" stroke-width=".8">
+    <ellipse cx="240" cy="200" rx="28" ry="46" transform="rotate(-18 240 200)"/>
+    <ellipse cx="240" cy="200" rx="12" ry="46" transform="rotate(-18 240 200)"/>
+    <ellipse cx="240" cy="200" rx="46" ry="14" transform="rotate(-18 240 200)"/>
+    <ellipse cx="240" cy="200" rx="46" ry="29" transform="rotate(-18 240 200)"/>
+    <path d="M185 217l110-35M224 151l32 97"/>
+  </g>
+  <g transform="rotate(-25 240 200)"><circle cx="403" cy="200" r="9" fill="#ff9c7b" opacity=".3"/><circle cx="403" cy="200" r="4.7" fill="#ffc29e"/></g>
+  <g transform="rotate(33 240 200)"><circle cx="78" cy="200" r="10" fill="#ff9c7b" opacity=".23"/><circle cx="78" cy="200" r="4.4" fill="#ffb490"/></g>
+  <g transform="rotate(88 240 200)"><circle cx="394" cy="200" r="9" fill="#b0e2c7" opacity=".21"/><circle cx="394" cy="200" r="4.3" fill="#bdebd0"/></g>
+  <g fill="#eac0b9" font-family="monospace" font-size="10" letter-spacing="1.15"><text x="43" y="53">OPS / 01</text><text x="437" y="353" text-anchor="end">KL, MY</text></g>
+</svg>
