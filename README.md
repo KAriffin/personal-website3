@@ -14,6 +14,16 @@ Open `http://localhost:8000`. The site needs no dependencies, build, secrets, or
 
 In this repository’s **Settings → Pages**, choose **Deploy from a branch**, then **main** and **/docs**. GitHub Pages publishes the contents of `docs/` to https://kariffin.github.io/personal-website3/. All internal asset paths work under that project subpath.
 
+## Product websites and contact forms
+
+The public marketing pages are `docs/o2ms/` and `docs/atdn/`. They live on the portfolio’s GitHub Pages site; the application repositories remain private and neither application is deployed here.
+
+1. In [Formspree](https://formspree.io/), create a form and set its email notifications to `frugalfoxcompany@gmail.com`. Complete any email verification Formspree requests.
+2. Copy the public Form ID from the provided `https://formspree.io/f/<FORM_ID>` endpoint into `formId` in `docs/assets/reach.js`. Both pages use that ID, and each submission includes its product name. Never add Gmail passwords or API keys to the repository.
+3. After redeploying, submit a clearly labeled test from each product page using non-sensitive data. Confirm both notifications arrive in Gmail and test replying to the submitted email address. If supported by your plan, restrict allowed domains to the production site.
+
+Until an ID is configured, both forms are disabled. The O2MS page offers a direct email link. Once enabled, submissions are processed by Formspree, not GitHub Pages, before notification to Gmail.
+
 ## Edit content
 
 - `docs/index.html`: copy, projects, experience, links and metadata.

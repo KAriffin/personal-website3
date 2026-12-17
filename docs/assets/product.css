@@ -1,0 +1,33 @@
+.product-site { --accent: #ffad8d; }
+.product-site.atdn-site { --accent: #a9ddc7; --site-art: #243f38; }
+.product-hero { display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(28px, 6vw, 90px); align-items: center; padding-top: clamp(54px, 9vw, 112px); }
+.product-hero h1 { max-width: 13ch; font-size: clamp(3.1rem, 6.1vw, 5.65rem); }
+.product-hero .hero-intro { max-width: 49ch; }
+.product-hero .project { --project: var(--accent); }
+.product-hero .project-viz { place-items: center; min-height: 268px; height: auto; padding: 25px; border: 0; }
+.product-hero .mini-app { transform: none; border-bottom: 1px solid #f8efdf48; border-radius: 9px; }
+.product-hero .mini-content { padding: 16px; }
+.product-hero .mini-bars { height: 74px; }
+.product-hero .mini-row { padding-block: 8px; }
+.workflow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; list-style: none; margin: 0; padding: 0; }
+.workflow li { padding: clamp(16px, 3vw, 25px); background: var(--panel); border: 1px solid var(--line); border-radius: 9px; }
+.workflow h3 { margin: 6px 0; font-size: 1.16rem; letter-spacing: -.015em; }
+.workflow p:last-child { margin: 0; color: var(--muted); font-size: .91rem; }
+.reach-card { display: grid; grid-template-columns: .8fr 1.2fr; align-items: start; gap: clamp(20px, 6vw, 72px); border: 1px solid var(--line); border-radius: 12px; padding: clamp(19px, 4vw, 42px); background: radial-gradient(ellipse at 0% 0%, var(--site-art, #4a2c30), var(--panel) 65%); }
+.reach-copy > p:last-child { margin: 14px 0 0; color: var(--muted); }
+.reach-form fieldset { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; min-width: 0; margin: 0; border: 0; padding: 0; }
+.reach-field { display: grid; gap: 4px; font-size: .89rem; }
+.reach-field small { color: var(--subtle); }
+.reach-message { grid-column: 1 / -1; }
+.reach-field input, .reach-field textarea { width: 100%; max-width: 100%; min-height: 44px; padding: 9px 11px; background: var(--bg); color: var(--text); border: 1px solid #766674; border-radius: 6px; font: inherit; }
+.reach-field textarea { min-height: 110px; resize: vertical; }
+.reach-form .button { justify-self: start; }
+.reach-form :disabled { cursor: not-allowed; opacity: .65; }
+.reach-note, .reach-status, .reach-fallback { font-size: .85rem; color: var(--muted); margin: 9px 0 0; overflow-wrap: anywhere; }
+.reach-status:not(:empty) { color: var(--accent); }
+.reach-fallback a { color: var(--text); text-decoration: underline; text-underline-offset: .2em; }
+@media (max-width: 760px) {
+  .product-hero, .reach-card { grid-template-columns: 1fr; }
+  .product-hero .project { max-width: 540px; }
+}
+@media (max-width: 570px) { .workflow, .reach-form fieldset { grid-template-columns: 1fr; } }

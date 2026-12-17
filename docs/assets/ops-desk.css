@@ -16,6 +16,7 @@
 [data-scan-session] { margin-top: 10px; }
 .desk-folder { transform: rotate(3deg); background: #e3a871; }
 .desk-folder::before { content: ''; position: absolute; z-index: -1; top: -6px; right: 13px; width: 32%; height: 9px; border-radius: 4px 4px 0 0; background: inherit; }
+.project-visit { margin-bottom: 14px; }
 .chapters { margin: 0; padding: 0; list-style: none; }
 .chapters details > ul { margin: 0 19px 16px 112px; padding-left: 1.15rem; color: var(--muted); font-size: .94rem; }
 .chapters details > ul li + li { margin-top: .45em; }
