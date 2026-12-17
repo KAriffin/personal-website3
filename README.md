@@ -1,6 +1,6 @@
 # Ahmad Kamal Ariffin · Portfolio
 
-A single-page portfolio for O2MS, Kehadiran+, and Ahmad Kamal Ariffin’s executive résumé. The project and experience sections are expandable; the two project previews respond to input in the browser. All demo data is fictional, no input leaves the page, and refreshing resets the demos. Kehadiran+ is a portfolio prototype, not a live integration.
+The Ops Desk is a static portfolio for Ahmad Kamal Ariffin. Desk objects link to a chronological career journey, O2MS, and ATDN+. The project and career sections are expandable; the project previews respond to input in the browser. Demo records are fictional, no input leaves the page, and refreshing resets the demos. The ATDN+ preview simulates the staff scan flow and does not connect to the Laravel application.
 
 ## Preview locally
 

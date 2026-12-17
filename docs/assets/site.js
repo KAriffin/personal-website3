@@ -25,30 +25,42 @@ if (ledger) {
 const attendance = document.querySelector('[data-demo="attendance"]');
 if (attendance) {
   const member = attendance.querySelector('select');
-  const checkIn = attendance.querySelector('[data-check-in]');
+  const scan = attendance.querySelector('[data-scan]');
+  const session = attendance.querySelector('[data-scan-session]');
+  const confirm = attendance.querySelector('[data-check-in]');
   const reset = attendance.querySelector('[data-reset]');
   const total = attendance.querySelector('[data-attendance-total]');
   const status = attendance.querySelector('[data-attendance-message]');
+  const initialMessage = 'Simulate a project QR scan to get started.';
   const present = new Set(['1', '2']);
   const render = (message) => {
     const label = member.selectedOptions[0].textContent;
-    checkIn.disabled = present.has(member.value);
-    total.textContent = `${present.size} / ${member.options.length} present`;
-    status.textContent = message || `${label} is ${checkIn.disabled ? 'already present' : 'pending'}.`;
+    const onSite = present.has(member.value);
+    confirm.textContent = onSite ? 'Check out' : 'Check in';
+    total.textContent = `${present.size} / ${member.options.length} on site`;
+    status.textContent = message || (session.hidden ? initialMessage : `${label} is ${onSite ? 'on site' : 'not on site'}.`);
   };
+  scan.addEventListener('click', () => {
+    session.hidden = false;
+    render();
+    member.focus();
+  });
   member.addEventListener('change', () => render());
-  checkIn.addEventListener('click', () => {
-    if (present.has(member.value)) return;
-    present.add(member.value);
-    if (document.activeElement === checkIn) reset.focus();
-    render(`${member.selectedOptions[0].textContent} checked in.`);
+  confirm.addEventListener('click', () => {
+    if (session.hidden) return;
+    const onSite = present.delete(member.value);
+    if (!onSite) present.add(member.value);
+    session.hidden = true;
+    scan.focus();
+    render(`${member.selectedOptions[0].textContent} checked ${onSite ? 'out' : 'in'}. Scan again for another action.`);
   });
   reset.addEventListener('click', () => {
     present.clear();
     present.add('1');
     present.add('2');
     member.value = '3';
-    render('Demo reset. Team member 03 is pending.');
+    session.hidden = true;
+    render(`Demo reset. ${initialMessage}`);
   });
   render();
   attendance.hidden = false;
